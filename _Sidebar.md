@@ -3,11 +3,12 @@
 ***
 
 # Libraries
-## Process
-### isProcess
-### new
-### load
-### getIdlePercentage
-### getAvgIdleTime
-### getAvgIdlePercentage
-### list
+### Process
+*findByThread
+*isProcess
+*new
+*load
+*getIdlePercentage
+*getAvgIdleTime
+*getAvgIdlePercentage
+*list
