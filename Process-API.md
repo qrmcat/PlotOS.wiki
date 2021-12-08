@@ -1,5 +1,8 @@
 ## This api can create processes from a string function or a file. It can also list all of the processes that are currently running and find a process by a thread.
 
+> ### process.findByThread(_thread_ thread)
+Finds a process by a thread.
+
 > ### process.isProcess()
 Returns true if the current thread is a process else returns nil.
 
