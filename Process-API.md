@@ -1,4 +1,4 @@
-## This api can create processes from a string function or a file. It can also list all of the processes that are currently running and find a process by a thread.
+## This api can create processes from a string function or a file. It can also list all of the processes that are currently running and find a process by a thread. This is almost the core of the OS.
 
 > ### process.findByThread(_thread_ thread)
 Finds a process by a thread.
