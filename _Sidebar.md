@@ -12,3 +12,10 @@
 * getAvgIdleTime
 * getAvgIdlePercentage
 * list
+
+### [Log4po](https://github.com/BomberPlayz/PlotOS/wiki/Log4po)
+* log
+* textComponentLog
+* textComponentListToString
+* newTextComponent
+* tableToTextComponentList
