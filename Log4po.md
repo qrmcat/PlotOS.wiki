@@ -6,6 +6,12 @@ ex: log4po.log("abc",{test={"hi"},"hi"})
 
 ***
 
+> ### log4po.error(_string_ ...)
+Logs out all strings that were passed to it in red
+ex: log4po.error("Error: abc", "asfosfaiko")
+
+***
+
 > ### log4po.textComponentLog(_TextComponent_ textComponent)
 Logs out text component or a list of text components
 ex: log4po.textComponentLog(textComponent)
