@@ -15,14 +15,14 @@ Creates a new process from the file at _absoluteFilePath_ with the name of _name
 ### `process.getIdleTime()`
 Returns the idle time.
 
-> ### process.getIdlePercentage()
+### `process.getIdlePercentage()`
 Returns the idle precentage.
 
-> ### process.getAvgIdleTime()
+### `process.getAvgIdleTime()`
 Returns the average idle time.
 
-> ### process.getAvgIdlePercentage()
+### `process.getAvgIdlePercentage()`
 Returns the average idle percentage.
 
-> ### process.list()
+### `process.list()`
 Returns a list of all processes.
